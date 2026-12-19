@@ -1,0 +1,81 @@
+/* Volkswagen-Inspired Image-Led Fleet Inventory & 5-Seat Capacity */
+.fg-fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.5rem;
+}
+
+.fg-vehicle-tile {
+  background: var(--fg-white);
+  border: 1px solid var(--fg-border);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--fg-dur-fast) ease, box-shadow var(--fg-dur-base) ease;
+}
+
+.fg-vehicle-tile:hover {
+  border-color: var(--fg-black);
+  box-shadow: 0 12px 28px -18px rgba(23, 25, 26, 0.25);
+}
+
+.fg-vehicle-photo {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #ecece8;
+}
+
+.fg-vehicle-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--fg-dur-slow) var(--fg-ease-automotive);
+}
+
+.fg-vehicle-tile:hover .fg-vehicle-photo img {
+  transform: scale(1.04);
+}
+
+.fg-vehicle-body {
+  padding: 1.1rem 1.2rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.55rem;
+}
+
+/* 5-Student Seat Capacity Indicator */
+.fg-seats-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.fg-seat-slot {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 800;
+  border: 1px dashed #9ca3af;
+  color: #6b7280;
+  background: #f8f8f6;
+}
+
+.fg-seat-slot-filled {
+  border-style: solid;
+  border-color: var(--fg-green);
+  background: var(--fg-green);
+  color: var(--fg-white);
+}
+
+.fg-seat-slot-filled-full {
+  border-color: #b91c1c;
+  background: #b91c1c;
+}

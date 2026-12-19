@@ -1,0 +1,52 @@
+/* Full-width near-black 4-column feature strip */
+.fg-feature-strip {
+  width: 100%;
+  background: var(--color-dark);
+  color: var(--color-white);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.fg-feature-strip-inner {
+  width: 100%;
+  max-width: var(--editorial-wide-width);
+  margin: 0 auto;
+  padding: 0 var(--editorial-pad-x);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.fg-feature-col {
+  padding: clamp(1.5rem, 2.5vw, 2.2rem) clamp(1rem, 2vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.35rem;
+  border-right: 1px solid var(--color-border-dark);
+}
+
+.fg-feature-col:first-child {
+  padding-left: 0;
+}
+
+.fg-feature-col:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.fg-feature-title {
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--color-white);
+  margin: 0;
+}
+
+.fg-feature-desc {
+  font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.64);
+  margin: 0;
+  max-width: 240px;
+}

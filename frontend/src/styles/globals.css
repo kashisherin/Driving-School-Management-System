@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "./tokens.css";
+@import "./variables.css";
+@import "./design-tokens.css";
+@import "./image-system.css";
+@import "./navigation.css";
+@import "./authentication.css";
+@import "./course-discovery.css";
+@import "./fleet.css";
+@import "./announcement.css";
+@import "./navbar.css";
+@import "./hero.css";
+@import "./feature-strip.css";
+@import "./journey.css";
+@import "./courses.css";
+@import "./testimonials.css";
+@import "./footer.css";
+@import "./sidebar.css";
+@import "./student.css";
+@import "./instructor.css";
+@import "./admin.css";
+@import "./registration-chat.css";
+@import "./tables.css";
+@import "./charts.css";
+@import "./animations.css";
+@import "./responsive.css";
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-editorial);
+  color: var(--fg-black);
+  background-color: var(--fg-warm-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--fg-yellow);
+  outline-offset: 2px;
+}
+
+.fg-card {
+  background: #ffffff;
+  border: 1px solid var(--fg-border);
+  border-radius: 6px;
+  box-shadow: var(--shadow-xs);
+}
+
+.fg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.fg-badge-success {
+  background: var(--status-success-bg);
+  color: var(--status-success-text);
+  border-color: var(--status-success-border);
+}
+
+.fg-badge-warning {
+  background: var(--status-warning-bg);
+  color: var(--status-warning-text);
+  border-color: var(--status-warning-border);
+}
+
+.fg-badge-danger {
+  background: var(--status-danger-bg);
+  color: var(--status-danger-text);
+  border-color: var(--status-danger-border);
+}
+
+.fg-badge-info {
+  background: var(--status-info-bg);
+  color: var(--status-info-text);
+  border-color: var(--status-info-border);
+}
+
+.fg-badge-neutral {
+  background: var(--fg-slate-100);
+  color: var(--fg-slate-700);
+  border-color: var(--fg-slate-200);
+}
+
+.fg-input,
+.fg-select,
+.fg-textarea {
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid #d4d4ce;
+  background: #ffffff;
+  padding: 0.58rem 0.8rem;
+  font-size: 0.875rem;
+  color: var(--fg-black);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.fg-input:focus,
+.fg-select:focus,
+.fg-textarea:focus {
+  outline: none;
+  border-color: var(--fg-green);
+  box-shadow: 0 0 0 3px rgba(16, 62, 50, 0.14);
+}

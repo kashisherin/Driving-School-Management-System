@@ -1,0 +1,38 @@
+/* FIRSTGEAR 360 — Unified BMW × Volkswagen × iTurn Design Tokens */
+:root {
+  /* Brand Identity */
+  --fg-green: #103e32;
+  --fg-green-deep: #0b2d24;
+  --fg-green-soft: #e9f2ef;
+  --fg-yellow: #f4c900;
+  --fg-yellow-hover: #e0b800;
+  --fg-black: #17191a;
+  --fg-charcoal: #222527;
+  --fg-warm-white: #fafaf8;
+  --fg-white: #ffffff;
+  --fg-muted: #777777;
+  --fg-border: #e5e5e2;
+  --fg-border-strong: #d0d0ca;
+  --fg-border-dark: rgba(255, 255, 255, 0.14);
+
+  /* Compatibility aliases */
+  --color-primary: var(--fg-yellow);
+  --color-primary-hover: var(--fg-yellow-hover);
+  --color-dark: var(--fg-black);
+  --color-background: var(--fg-warm-white);
+  --color-white: var(--fg-white);
+  --color-muted: var(--fg-muted);
+  --color-border: var(--fg-border);
+  --color-green: var(--fg-green);
+
+  /* Motion */
+  --fg-ease-automotive: cubic-bezier(0.22, 1, 0.36, 1);
+  --fg-dur-fast: 160ms;
+  --fg-dur-base: 260ms;
+  --fg-dur-slow: 480ms;
+
+  /* Hybrid Navigation Dimensions */
+  --fg-topbar-h: 64px;
+  --fg-sidebar-w: 272px;
+  --fg-sidebar-cw: 76px;
+}

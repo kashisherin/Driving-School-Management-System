@@ -1,0 +1,16 @@
+.fg-chart-container {
+  width: 100%;
+  height: 260px;
+}
+
+.fg-chart-container-sm {
+  width: 100%;
+  height: 220px;
+}
+
+.recharts-default-tooltip {
+  border-radius: 8px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 8px 24px -6px rgba(15, 34, 61, 0.14) !important;
+  font-size: 0.78rem !important;
+}

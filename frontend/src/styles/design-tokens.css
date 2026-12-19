@@ -1,0 +1,76 @@
+:root {
+  /* Core Neutral Palette */
+  --fg-navy-950: #07101e;
+  --fg-navy-900: #0b1628;
+  --fg-navy-800: #0f223d;
+  --fg-navy-700: #173054;
+  --fg-navy-600: #24426d;
+
+  --fg-slate-900: #0f172a;
+  --fg-slate-800: #1e293b;
+  --fg-slate-700: #334155;
+  --fg-slate-600: #475569;
+  --fg-slate-500: #64748b;
+  --fg-slate-400: #94a3b8;
+  --fg-slate-300: #cbd5e1;
+  --fg-slate-200: #e2e8f0;
+  --fg-slate-100: #f1f5f9;
+  --fg-slate-50: #f8fafc;
+
+  /* Student Portal — Warm White, Deep Navy, Teal */
+  --student-bg: #faf8f5;
+  --student-surface: #ffffff;
+  --student-surface-muted: #f4f1ec;
+  --student-border: #e7e2da;
+  --student-primary: #0f223d;
+  --student-accent: #0d9488;
+  --student-accent-soft: #e6f6f4;
+  --student-accent-hover: #0f766e;
+
+  /* Instructor Portal — Light Grey, Charcoal, Electric Blue */
+  --instructor-bg: #f1f3f6;
+  --instructor-surface: #ffffff;
+  --instructor-surface-muted: #e9ecf1;
+  --instructor-border: #d9dee6;
+  --instructor-text: #1c2331;
+  --instructor-accent: #2563eb;
+  --instructor-accent-soft: #eff5ff;
+  --instructor-accent-hover: #1d4ed8;
+
+  /* Admin Portal — Dark Navy Sidebar, White & Slate Content */
+  --admin-sidebar-bg: #0b1628;
+  --admin-sidebar-border: #172844;
+  --admin-sidebar-text: #cbd5e1;
+  --admin-bg: #f8fafc;
+  --admin-surface: #ffffff;
+  --admin-border: #e2e8f0;
+  --admin-accent: #0f223d;
+  --admin-accent-soft: #eef2f8;
+
+  /* Semantic Status Tokens */
+  --status-success-bg: #ecfdf5;
+  --status-success-text: #047857;
+  --status-success-border: #a7f3d0;
+  --status-warning-bg: #fffbeb;
+  --status-warning-text: #b45309;
+  --status-warning-border: #fde68a;
+  --status-danger-bg: #fef2f2;
+  --status-danger-text: #b91c1c;
+  --status-danger-border: #fecaca;
+  --status-info-bg: #eff6ff;
+  --status-info-text: #1d4ed8;
+  --status-info-border: #bfdbfe;
+
+  /* Radii & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-xs: 0 1px 2px rgba(15, 34, 61, 0.04);
+  --shadow-sm: 0 2px 8px -2px rgba(15, 34, 61, 0.06), 0 1px 2px rgba(15, 34, 61, 0.03);
+  --shadow-md: 0 8px 24px -6px rgba(15, 34, 61, 0.09);
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 76px;
+  --topbar-height: 64px;
+}

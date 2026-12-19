@@ -1,0 +1,59 @@
+.portal-instructor {
+  background: var(--instructor-bg);
+  color: var(--instructor-text);
+  min-height: 100vh;
+}
+
+.portal-instructor .fg-panel {
+  background: var(--instructor-surface);
+  border: 1px solid var(--instructor-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-xs);
+}
+
+.portal-instructor .fg-btn-primary {
+  background: var(--instructor-accent);
+  color: #ffffff;
+  border: 1px solid var(--instructor-accent);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.9rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  transition: background 140ms ease;
+}
+
+.portal-instructor .fg-btn-primary:hover:not(:disabled) {
+  background: var(--instructor-accent-hover);
+}
+
+.portal-instructor .fg-btn-secondary {
+  background: #ffffff;
+  color: var(--instructor-text);
+  border: 1px solid var(--instructor-border);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.9rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.instructor-capacity-meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--instructor-accent-soft);
+  border: 1px solid #bfdbfe;
+  color: #1e40af;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.instructor-dense-row {
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid #eef1f5;
+}
+
+.instructor-dense-row:last-child {
+  border-bottom: none;
+}

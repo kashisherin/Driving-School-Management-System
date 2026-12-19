@@ -1,0 +1,68 @@
+.portal-student {
+  background: var(--student-bg);
+  color: var(--student-primary);
+  min-height: 100vh;
+}
+
+.portal-student .fg-panel {
+  background: var(--student-surface);
+  border: 1px solid var(--student-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.portal-student .fg-panel-muted {
+  background: var(--student-surface-muted);
+  border: 1px solid var(--student-border);
+  border-radius: var(--radius-md);
+}
+
+.portal-student .fg-btn-primary {
+  background: var(--student-accent);
+  color: #ffffff;
+  border: 1px solid var(--student-accent);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background 150ms ease, transform 120ms ease;
+}
+
+.portal-student .fg-btn-primary:hover:not(:disabled) {
+  background: var(--student-accent-hover);
+}
+
+.portal-student .fg-btn-secondary {
+  background: #ffffff;
+  color: var(--student-primary);
+  border: 1px solid var(--student-border);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.portal-student .fg-btn-secondary:hover:not(:disabled) {
+  background: var(--student-surface-muted);
+}
+
+.student-hero-band {
+  background: #0f223d;
+  color: #f8fafc;
+  border-radius: var(--radius-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.student-progress-track {
+  height: 8px;
+  background: var(--student-surface-muted);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.student-progress-fill {
+  height: 100%;
+  background: var(--student-accent);
+  border-radius: 9999px;
+}

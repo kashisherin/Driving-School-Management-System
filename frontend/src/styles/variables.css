@@ -1,0 +1,29 @@
+:root {
+  /* FirstGear 360 Editorial / Reference Design Tokens */
+  --color-primary: #f4c900;
+  --color-primary-hover: #e0b800;
+  --color-dark: #17191a;
+  --color-dark-soft: #232628;
+  --color-background: #fafaf8;
+  --color-white: #ffffff;
+  --color-muted: #777777;
+  --color-muted-light: #a3a3a0;
+  --color-border: #e5e5e2;
+  --color-border-dark: rgba(255, 255, 255, 0.14);
+  --color-green: #103e32;
+  --color-green-deep: #0b2d24;
+
+  /* Editorial Layout Tokens */
+  --editorial-max-width: 1200px;
+  --editorial-wide-width: 1360px;
+  --editorial-pad-x: clamp(1.25rem, 4vw, 3rem);
+  --editorial-section-y: clamp(4rem, 7vw, 6.25rem);
+
+  /* Typography */
+  --font-editorial: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --text-label: 0.72rem;
+  --text-body: 0.95rem;
+  --text-h1: clamp(2.1rem, 4vw, 3.25rem);
+  --text-h2: clamp(2.25rem, 4.4vw, 3.65rem);
+  --text-h3: clamp(1.45rem, 2.4vw, 2rem);
+}

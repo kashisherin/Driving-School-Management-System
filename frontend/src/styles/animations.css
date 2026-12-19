@@ -1,0 +1,37 @@
+@keyframes fg-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes fg-bounce {
+  0%, 80%, 100% {
+    transform: scale(0.7);
+    opacity: 0.4;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.fg-skeleton {
+  background: linear-gradient(90deg, #edeff3 25%, #f6f7f9 50%, #edeff3 75%);
+  background-size: 200% 100%;
+  animation: fg-shimmer 1.4s ease-in-out infinite;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fg-skeleton,
+  .typing-dot,
+  .fg-light-dot {
+    animation: none !important;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,81 @@
+/* Image-First Automotive Media System */
+.fg-media-frame {
+  position: relative;
+  overflow: hidden;
+  background: #e9e9e4;
+}
+
+.fg-media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--fg-dur-slow) var(--fg-ease-automotive);
+}
+
+.fg-media-frame:hover img {
+  transform: scale(1.03);
+}
+
+.fg-media-16x9 { aspect-ratio: 16 / 9; }
+.fg-media-4x3 { aspect-ratio: 4 / 3; }
+.fg-media-3x2 { aspect-ratio: 3 / 2; }
+.fg-media-21x9 { aspect-ratio: 21 / 9; }
+
+.fg-scrim-hero {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(16, 18, 19, 0.86) 0%,
+    rgba(16, 18, 19, 0.56) 46%,
+    rgba(16, 18, 19, 0.14) 100%
+  );
+  z-index: 1;
+}
+
+.fg-scrim-bottom {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(16, 18, 19, 0.84) 0%,
+    rgba(16, 18, 19, 0.32) 48%,
+    rgba(16, 18, 19, 0.08) 100%
+  );
+  z-index: 1;
+}
+
+/* Editorial Hero Banner inside portals */
+.fg-portal-hero {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  min-height: 250px;
+  background: var(--fg-black);
+  color: var(--fg-white);
+  display: flex;
+  align-items: flex-end;
+}
+
+.fg-portal-hero-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  z-index: 0;
+}
+
+.fg-portal-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}

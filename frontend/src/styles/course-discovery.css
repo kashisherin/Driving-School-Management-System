@@ -1,0 +1,65 @@
+/* Volkswagen × iTurn Course Discovery & Comparison */
+.fg-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--fg-border);
+  margin-bottom: 2.25rem;
+}
+
+.fg-filter-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.fg-filter-tab {
+  padding: 0.45rem 0.95rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--fg-muted);
+  background: transparent;
+  border: 1px solid var(--fg-border);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all var(--fg-dur-fast) ease;
+}
+
+.fg-filter-tab:hover {
+  border-color: var(--fg-black);
+  color: var(--fg-black);
+}
+
+.fg-filter-tab-active {
+  background: var(--fg-black);
+  border-color: var(--fg-black);
+  color: var(--fg-white);
+}
+
+.fg-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--fg-white);
+  border-top: 2px solid var(--fg-black);
+}
+
+.fg-compare-table th,
+.fg-compare-table td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--fg-border);
+  font-size: 0.84rem;
+}
+
+.fg-compare-table thead th {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  background: var(--fg-warm-white);
+}

@@ -1,0 +1,101 @@
+/* Slim dark forest-green promotional announcement bar */
+.fg-announcement {
+  position: relative;
+  width: 100%;
+  background: var(--color-green);
+  color: var(--color-white);
+  min-height: 38px;
+  padding: 0.42rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.fg-announcement-inner {
+  width: 100%;
+  max-width: var(--editorial-wide-width);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 2;
+}
+
+.fg-announcement-lights {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.fg-light-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background: var(--color-primary);
+  opacity: 0.85;
+  animation: fg-twinkle 2.6s ease-in-out infinite;
+}
+
+.fg-light-dot:nth-child(2) {
+  background: #ffffff;
+  animation-delay: 0.55s;
+}
+
+.fg-light-dot:nth-child(3) {
+  background: #4ade80;
+  animation-delay: 1.1s;
+}
+
+.fg-announcement-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.fg-announcement-text {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.fg-announcement-sep {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.75rem;
+}
+
+.fg-announcement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--color-primary);
+  color: var(--color-dark);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: background 150ms ease;
+}
+
+.fg-announcement-badge:hover {
+  background: var(--color-primary-hover);
+}
+
+@keyframes fg-twinkle {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
