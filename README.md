@@ -6,10 +6,10 @@ FirstGear 360 is a full-stack driving school management platform uniting **Stude
 
 ## Architecture Overview
 
-- **Frontend (`frontend/`)**: Next.js 15, React 19, TypeScript, Tailwind CSS, Framer Motion, Lucide React, Recharts, React Hook Form + Zod, scoped CSS design system under `src/styles/`.
-  - **Student Portal (`/student/*`)**: Warm alabaster (`#FAF8F5`), deep navy (`#0F223D`), teal (`#0D9488`).
-  - **Instructor Workspace (`/instructor/*`)**: Light grey (`#F1F3F6`), charcoal (`#1C2331`), electric blue (`#2563EB`), compact tables & `X/5` capacity meter.
-  - **Admin Console (`/admin/*`)**: Dark navy sidebar (`#0B1628`), white & slate workspace, Recharts analytics, immutable audit trail.
+- **Frontend (`frontend/`)**: Next.js 15, React 19, TypeScript, Tailwind CSS, Framer Motion, Lucide React, Recharts, React Hook Form + Zod. Visual identity "Asphalt & Ignition" — see `frontend/DESIGN.md` (tokens, layered stylesheets under `src/styles/`, self-hosted variable fonts, media registry).
+  - **Student Portal (`/student/*`)** — "Open Road": warm chalk, ignition orange, image-led and personal.
+  - **Instructor Workspace (`/instructor/*`)** — "Cockpit": cool greys, instrument blue, dense run sheet and scoring console.
+  - **Admin Console (`/admin/*`)** — "Control Tower": dark operations console, Recharts analytics, Kanban registration queue, immutable audit log.
 - **Backend (`backend/`)**: FastAPI, SQLAlchemy 2, Pydantic v2, Alembic, bcrypt password hashing, JWT access + refresh tokens (Bearer + HttpOnly cookies), atomic slot booking transactions (`SELECT ... FOR UPDATE` on PostgreSQL + `UNIQUE(time_slot_id)`), and secure document uploads.
 - **AI Service (`backend/app/ai/`)**: Local Ollama client (`gemma4:e2b` / `qwen2.5:3b`) with verified backend tool calls (`tool_list_courses`, `tool_create_registration`, `tool_get_available_slots`, `tool_get_student_evaluation_summary`) and deterministic guided fallback when Ollama is offline. Never invents fees, availability, approvals, eligibility, or test dates.
 
